@@ -1,1 +1,1 @@
-![Diagram](https://drive.google.com/file/d/1arkmhPzqdc-_fyySRU-1EonNZlAAnsSV/view)
+[[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/mvp/index.html]]
