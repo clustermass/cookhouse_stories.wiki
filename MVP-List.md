@@ -1,1 +1,1 @@
-[[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/mvp/index.html]]
+[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/mvp/index.html]
