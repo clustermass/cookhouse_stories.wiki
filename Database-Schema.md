@@ -42,7 +42,7 @@
 | body                                      | text    | Not null                                                                                                                       |
 | Steps                                     |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
-| video_id                                  | integer | not null; foreign key (references video)                                                                                       |
+| video_id                                  | integer | foreign key (references video)                                                                                       |
 | body                                      | text    | Not null                                                                                                                       |
 | Category                                  |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
