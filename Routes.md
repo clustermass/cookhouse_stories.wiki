@@ -10,15 +10,15 @@
        - DELETE /api/session - log out
     - _recipes_
        - GET /api/ - returns all recipes 
-       - GET /api/recipes/:recId - returns recipe
+       - GET /api/recipes/:id - returns recipe
        - GET /api/recipes/new - returns new recipe form
-       - GET /api/recipes/:recId/edit - returns recipe edit form
+       - GET /api/recipes/:id/edit - returns recipe edit form
        - POST /api/recipe - creates a recipe
-       - PATCH /api/recipes/:recId - updates a recipe
-       - DELETE /api/recipes/:recId - remove a recipe
+       - PATCH /api/recipes/:id - updates a recipe
+       - DELETE /api/recipes/:id - remove a recipe
      - _comments_
-       - POST /api/recipes/:recId/add - add comment to recipe
-
+       - POST /api/recipes/:id/add - add comment to recipe
+       - GET /api/comments - gets comment(s) from server
 
 
 * **Frontend Routes**
