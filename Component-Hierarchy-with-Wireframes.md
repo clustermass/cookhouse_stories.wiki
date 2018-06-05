@@ -32,6 +32,19 @@ Note: All other components are rendered inside of MainPage
 
 [[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/wireframes_img/image6.png|alt=1]]
 
+# Add New Recipie page 
+* AddRecipeContainer + AddRecipe
+  - Route: /#/recipe/new
+  - State: recipes , users, comments, images, comments, session, ingredients
+  - Components:
+    - AddRecipeContainer 
+      - AddRecipe
+
+
+
+
+[[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/wireframes_img/image2.png|alt=1]]
+
 # Search page 
 * SearchIndexContainer+ SearchIndex + SearchRecipeIndexItemContainer + SearchRecipeIndexItem
   - Route: /#/search
@@ -55,8 +68,6 @@ Note: All other components are rendered inside of MainPage
 
 [[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/wireframes_img/image5.png|alt=1]]
 
-
-[[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/wireframes_img/image2.png|alt=1]]
 
 
 
