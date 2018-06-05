@@ -7,11 +7,12 @@ Cookhouse Stories, a Kitchen Stories clone, is a recipe database that allows use
    - Users can't use certain features without logging in (creating recipes, commenting them )
 3. Recipes (06/09/2018, 3 days)
    - Logged in users can create recipe
-4. Comments & favourites (06/10/2018, 1 day)
+4. Comments (06/10/2018, 0.7 day)
+5. Favorites (06/10/2018, 0.3 day) 
    - Logged in users can add recipes to favourites
    - Logged in users can comment recipes 
-5. Search Recipes (06/11/2018, 1 day)
+6. Search Recipes (06/11/2018, 1 day)
    - Users can search recipes 
-6. Styling   (06/13/2018, 2 day)
+7. Styling   (06/13/2018, 2 day)
    - CSS and styling
-7. Production README (06/14/2018, 0.5 days)
+8. Production README (06/14/2018, 0.5 days)
