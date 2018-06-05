@@ -1,13 +1,10 @@
 Component Hierarchy with Wireframes.
 Functional Component Hierarchy
-1. one
-   * nested
-
-2. two
-   * nested
-
-3. three
-   * nested
+Root
+* App
+* * NavBar
+* * MainPage
+* * Footer
 
 [[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/wireframes_img/image1.png|alt=1]]
 [[https://github.com/clustermass/cookhouse_stories/blob/master/wiki/wireframes_img/image2.png|alt=1]]
