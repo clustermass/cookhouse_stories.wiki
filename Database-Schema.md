@@ -55,4 +55,4 @@
 | cuisine                                   | string  | Not null                                                                                                                       |
 | Ingredients Measuring                     |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
-| ingredient                                | string  | Not null; unique                                                                                                               |
+| name                                      | string  | Not null; unique                                                                                                               |
