@@ -1,8 +1,8 @@
 Component Hierarchy with Wireframes.
 Functional Component Hierarchy
-Root
-*App
-**NavBar
+1. Root
+*1.App
+*NavBar
 **MainPage
 **Footer
 
