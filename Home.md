@@ -4,6 +4,4 @@
 [Database Schema](https://github.com/clustermass/cookhouse_stories/wiki/Database-Schema)<br>
 [Routes](https://docs.google.com/document/d/13dZlcZ2LFp5wa6mvt3M7CTi3b9A_ZQgLL3Rwx9PsjU0/edit?usp=sharing)<br>
 [Sample State](https://github.com/clustermass/cookhouse_stories/wiki/Sample-State)<br>
-[Wireframes](
-https://docs.google.com/document/d/1BObQPt5Efu77jhMCwRaHjcHBMMrt7MwO2Ljx-rMVJuc/edit?usp=sharing
-)<br>
+[Wireframes](https://github.com/clustermass/cookhouse_stories/wiki/Component-Hierarchy-with-Wireframes)<br>
