@@ -46,13 +46,13 @@
 | body                                      | text    | Not null                                                                                                                       |
 | Category                                  |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
-| category                                  | string  | Not null; unique                                                                                                               |
+| name                                      | string  | Not null; unique                                                                                                               |
 | Diet                                      |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
-| diet                                      | string  | Not null; unique                                                                                                               |
+| name                                      | string  | Not null; unique                                                                                                               |
 | Cuisine                                   |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
-| cuisine                                   | string  | Not null                                                                                                                       |
+| name                                      | string  | Not null                                                                                                                       |
 | Ingredients Measuring                     |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
 | name                                      | string  | Not null; unique                                                                                                               |
