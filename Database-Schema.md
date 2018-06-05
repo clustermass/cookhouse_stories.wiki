@@ -56,4 +56,3 @@
 | Ingredients Measuring                     |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
 | ingredient                                | string  | Not null; unique                                                                                                               |
-|                                           |         |                                                                                                                                |
