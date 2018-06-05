@@ -2,7 +2,8 @@
 |-------------------------------------------|---------|--------------------------------------------------------------------------------------------------------------------------------|
 | id                                        | integer | not null; primary key                                                                                                          |
 | username                                  | string  | not null; indexed; unique                                                                                                      |
-| password_digest                           | string  | not null                                                                                                                       |
+| password_digest                           | string  | not null  
+| name                                      | string  |                                                                                                                      |
 | session_token                             | string  | not null; indexed; unique                                                                                                      |
 | Recipes                                   |         |                                                                                                                                |
 | id                                        | integer | not null; primary key                                                                                                          |
