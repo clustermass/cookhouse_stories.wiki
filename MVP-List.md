@@ -12,6 +12,6 @@ Cookhouse Stories, a Kitchen Stories clone, is a recipe database that allows use
    - Logged in users can comment recipes 
 5. Search Recipes (06/11/2018, 1 day)
    - Users can search recipes 
-6. Search Recipes  (06/13/2018, 2 day)
+6. Styling   (06/13/2018, 2 day)
    - CSS and styling
 7. Production README (06/14/2018, 0.5 days)
