@@ -29,7 +29,7 @@
 | name                                      | string  | Not null; unique                                                                                                               |
 | Difficulty                                |         |                                                                                                                                |
 | id                                        | integer | not null; primary key                                                                                                          |
-| difficulty                                | string  | Not null; unique                                                                                                               |
+| level                                     | string  | Not null; unique                                                                                                               |
 | Ingredients join table                    |         |                                                                                                                                |
 | recepie_id                                | integer | not null; foreign key (references recipes);  indexed; part of a unique combination recepie_id with ingridient_id               |
 | ingridient_id                             | integer | not null; foreign key (references ingredient);  indexed; part of a unique combination recepie_id with ingridient_id            |
