@@ -24,7 +24,7 @@
 | video_url                                 | string  | Not null                                                                                                                       |
 | Users to Recipes join table for favorites |         |                                                                                                                                |
 | user_id                                   | integer | not null; foreign key (references users);  indexed; part of a unique combination user_id with recipe_id                        |
-| recipe_id                                 | integer | not null; foreign key (references recipes);  indexed; part of a unique combination user_id with user_id                        |
+| recipe_id                                 | integer | not null; foreign key (references recipes);  indexed; part of a unique combination user_id with recipe_id                        |
 | Ingredients                               |         |                                                                                                                                |
 | id                                        | integer | not null; primary key                                                                                                          |
 | name                                      | string  | Not null; unique                                                                                                               |
