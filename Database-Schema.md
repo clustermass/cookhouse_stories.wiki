@@ -14,7 +14,7 @@
 | difficulty_id                             | integer | not null; foreign key (references difficulty)                                                                                  |
 | cuisine_id                                | integer | not null; foreign key (references cuisine)                                                                                     |
 | category_id                               | integer | not null; foreign key (references category)                                                                                    |
-| main_ingridient                           | integer | not null; foreign key (references ingredients)                                                                                 |
+| main_ingredient                         | integer | not null; foreign key (references ingredients)                                                                                 |
 | diet_id                                   | integer | not null; foreign key (references diet)                                                                                        |
 | step_id                                   | integer | not null; foreign key (references step)                                                                                        |
 | Videos                                    |         |                                                                                                                                |
@@ -33,13 +33,13 @@
 | level                                     | string  | Not null; unique                                                                                                               |
 | Ingredients join table                    |         |                                                                                                                                |
 | recepie_id                                | integer | not null; foreign key (references recipes);  indexed; part of a unique combination recepie_id with ingridient_id               |
-| ingridient_id                             | integer | not null; foreign key (references ingredient);  indexed; part of a unique combination recepie_id with ingridient_id            |
+| ingredient_id                             | integer | not null; foreign key (references ingredient);  indexed; part of a unique combination recipe_id with ingredient_id            |
 | ingridient_amount                         | integer | Not null                                                                                                                       |
 | ingridient_measuring                      | string  | not null; foreign key,(references ingridient_measuring);  indexed;  part of a unique combination ingridient_id with recepie_id |
 | Comments                                  |         |                                                                                                                                |
 | id                                        | integer | Not null                                                                                                                       |
 | user_id                                   | integer | not null; foreign key (references comment author - user_id)                                                                    |
-| recepie_id                                | integer | not null; foreign key (references recipe)                                                                                      |
+| recipe_id                                | integer | not null; foreign key (references recipe)                                                                                      |
 | body                                      | text    | Not null                                                                                                                       |
 | Steps                                     |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
