@@ -53,7 +53,8 @@
 | name                                      | string  | Not null; unique                                                                                                               |
 | Cuisine                                   |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
-| name                                      | string  | Not null                                                                                                                       |
+| name                                      | string  | Not null     
+| country                                      | string  |                                                                                                                                                                                                                                     |
 | Ingredients Measuring                     |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
 | name                                      | string  | Not null; unique                                                                                                               |
