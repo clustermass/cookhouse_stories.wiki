@@ -55,6 +55,6 @@
 | id                                        | integer | Not null; primary key                                                                                                          |
 | name                                      | string  | Not null     
 | country                                      | string  |                                                                                                                                                                                                                                     |
-| Ingredients Measuring                     |         |                                                                                                                                |
+| Measurings                                |         |                                                                                                                                |
 | id                                        | integer | Not null; primary key                                                                                                          |
 | name                                      | string  | Not null; unique                                                                                                               |
