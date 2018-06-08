@@ -14,7 +14,7 @@
 | difficulty_id                             | integer | not null; foreign key (references difficulty)                                                                                  |
 | cuisine_id                                | integer | not null; foreign key (references cuisine)                                                                                     |
 | category_id                               | integer | not null; foreign key (references category)                                                                                    |
-| main_ingredient                         | integer | not null; foreign key (references ingredients)                                                                                 |
+| main_ingredient_id                         | integer | not null; foreign key (references ingredients)                                                                                 |
 | diet_id                                   | integer | not null; foreign key (references diet)                                                                                        |
 | step_id                                   | integer | not null; foreign key (references step)                                                                                        |
 | Videos                                    |         |                                                                                                                                |
